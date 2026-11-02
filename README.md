@@ -3,8 +3,11 @@
 ![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![Julia 1.11+](https://img.shields.io/badge/Julia-1.11%2B-9558B2?logo=julia&logoColor=white)
 ![License BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-4C8C2B)
+[![bioRxiv preprint](https://img.shields.io/badge/bioRxiv-preprint-b31b1b)](https://doi.org/10.64898/2026.09.07.749974)
 
 **Differentiable mechanistic simulation for dose-amplitude, dose-timing, and individualized regimen optimization.** DiffDose applies automatic differentiation to clinical dosing controls
+
+**Paper:** [DiffDose: Differentiable Programming for Personalized Dose-Regimen Optimal Control](https://doi.org/10.64898/2026.09.07.749974) (*bioRxiv*, 2026).
 
 <p align="center">
   <img src="Figures/Figure1_DiffDose.svg" alt="DiffDose connects dosing controls, hybrid mechanistic models, differentiable simulation, and constrained optimization." width="100%">
