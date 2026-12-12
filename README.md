@@ -10,7 +10,7 @@
 **Paper:** [DiffDose: Differentiable Programming for Personalized Dose-Regimen Optimal Control](https://doi.org/10.64898/2026.09.07.749974) (*bioRxiv*, 2026).
 
 <p align="center">
-  <img src="Figures/Figure1_DiffDose.svg" alt="DiffDose connects dosing controls, hybrid mechanistic models, differentiable simulation, and constrained optimization." width="100%">
+  <img src="Figures/DiffDose_Thumbnail.png" alt="DiffDose connects dosing controls, hybrid mechanistic models, differentiable simulation, and constrained optimization." width="100%">
 </p>
 
 ## Analyses
